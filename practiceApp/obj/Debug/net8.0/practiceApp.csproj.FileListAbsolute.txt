@@ -1,0 +1,14 @@
+D:\BridgeLabz\practiceApp11\practiceApp\bin\Debug\net8.0\practiceApp.exe
+D:\BridgeLabz\practiceApp11\practiceApp\bin\Debug\net8.0\practiceApp.deps.json
+D:\BridgeLabz\practiceApp11\practiceApp\bin\Debug\net8.0\practiceApp.runtimeconfig.json
+D:\BridgeLabz\practiceApp11\practiceApp\bin\Debug\net8.0\practiceApp.dll
+D:\BridgeLabz\practiceApp11\practiceApp\bin\Debug\net8.0\practiceApp.pdb
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.AssemblyInfoInputs.cache
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.AssemblyInfo.cs
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.csproj.CoreCompileInputs.cache
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.dll
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\refint\practiceApp.dll
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.pdb
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\practiceApp.genruntimeconfig.cache
+D:\BridgeLabz\practiceApp11\practiceApp\obj\Debug\net8.0\ref\practiceApp.dll
